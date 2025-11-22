@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T2-Note | Elevate Your Game</title>
+    <meta name="description" content="卓球の練習や試合の記録、SNS機能で卓球ライフを次のレベルへ。T2-Note公式サイト。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="T2-Note Logo"
+                    style="height: 40px; vertical-align: middle; margin-right: 10px; border-radius: 8px;">
+                T2-Note
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#features">機能</a></li>
+                    <li><a href="#reviews">ユーザーの声</a></li>
+                    <li><a href="#" class="btn-download">ダウンロード</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger-menu" aria-label="Menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-grid"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>卓球ライフを、<br><span>もっと楽しく。</span></h1>
+                    <p>練習の記録から、ライバルとの交流まで。<br>T2-Noteは、あなたの卓球ライフをサポートするパートナーです。</p>
+                    <div class="hero-btns">
+                        <button class="btn-primary">ダウンロード</button>
+                        <button class="btn-secondary">詳しく見る</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <img src="assets/feature_input.png" alt="T2-Note App Screen">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">主な機能</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-img-container">
+                            <img src="assets/feature_input.png" alt="ラクラク入力">
+                        </div>
+                        <h3>ラクラク入力</h3>
+                        <p>直感的な操作で、試合結果や練習内容をサクサク記録できます。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-img-container">
+                            <img src="assets/feature_search.png" alt="メモを検索">
+                        </div>
+                        <h3>メモを検索</h3>
+                        <p>過去の対戦相手や練習メモを、キーワードですぐに見つけられます。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-img-container">
+                            <img src="assets/feature_timeline.png" alt="タイムライン機能">
+                        </div>
+                        <h3>タイムライン</h3>
+                        <p>友達の練習状況や試合結果をタイムラインでチェックしてモチベーションUP！</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-img-container">
+                            <img src="assets/feature_share.png" alt="メモを共有">
+                        </div>
+                        <h3>メモを共有</h3>
+                        <p>練習メニューや試合の反省点を、チームメイトやコーチと簡単に共有できます。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">ユーザーの声</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">「練習の記録が本当に楽になりました！グラフで成長が見えるのが楽しいです。」</p>
+                        <p class="review-author">高校生 卓球部員</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">「チームのみんなで使っています。お互いの練習内容が見えるので、切磋琢磨できています。」</p>
+                        <p class="review-author">社会人クラブ チームリーダー</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">「対戦相手のメモを検索できるのが便利すぎます。試合前の対策に欠かせません。」</p>
+                        <p class="review-author">大学生 選手</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase section removed as it is redundant with features now -->
+
+        <section class="cta">
+            <div class="container">
+                <h2>さあ、始めよう！</h2>
+                <p>T2-Noteで、あなたの卓球ライフをもっと充実させましょう。</p>
+                <button class="btn-white">無料でダウンロード</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">T2-Note</div>
+            <ul class="footer-links">
+                <li><a href="#">利用規約</a></li>
+                <li><a href="#">プライバシーポリシー</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="copyright">&copy; 2024 T2-Note. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-nav-list">
+            <a href="#features" class="mobile-link">機能</a>
+            <a href="#reviews" class="mobile-link">ユーザーの声</a>
+            <a href="#" class="btn-download mobile-link">ダウンロード</a>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
